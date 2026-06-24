@@ -1,0 +1,10 @@
+{
+    "java.project.referencedLibraries": [
+        "C:/JavaFX/javafx-sdk-26.0.1/lib/*.jar",
+        "Lib/ucanaccess-5.0.1.jar",
+        "Lib/commons-lang3-3.8.1.jar",
+        "Lib/commons-logging-1.2.jar",
+        "Lib/hsqldb-2.5.0.jar",
+        "Lib/jackcess-3.0.1.jar"
+    ]
+}
